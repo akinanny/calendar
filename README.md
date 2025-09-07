@@ -16,6 +16,10 @@
 ## Tutorials
 - [Create iOS Calendar App in Swift with CalendarKit](https://www.youtube.com/watch?v=cJ63-_z1qg8)
 
+## Documentation
+
+- See the full API and usage docs in the [`docs/` directory](./docs/README.md).
+
 ## Getting Started
 To run the app, just clone the repository and open `Calendar.xcodeproj`. If you'd like to edit the code, press "Use this template" to copy this repository to your GitHub account and keep your changes.
 
